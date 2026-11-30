@@ -1,0 +1,6 @@
+{
+  "name": "Trivan Empire",
+  "description": "Subject-wise PDF library Android application for Accounting, Business Law, Business Economics, and Quantitative Aptitude with local phone storage, search, upload, and built-in PDF reader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
